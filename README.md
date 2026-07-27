@@ -158,7 +158,7 @@ pip install streamlit tensorflow nltk numpy matplotlib scikit-learn
 Run the training notebook.
 
 ```
-email_chatbot.ipynb
+Email_Assistant.ipynb
 ```
 
 This generates:
