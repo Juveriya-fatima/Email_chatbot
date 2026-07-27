@@ -1,0 +1,604 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "Hi",
+        "Hello",
+        "Hey",
+        "Good morning",
+        "Good afternoon",
+        "Good evening",
+        "Is anyone there?",
+        "Yo",
+        "Hey there",
+        "Hi bot"
+      ],
+      "responses": [
+        "Hello! I'm MailMate, your personal email-writing assistant. Tell me what kind of email you need, and I'll draft it for you instantly.",
+        "Hey there! Ready to turn your thoughts into a polished email? Just tell me the type of email you need (leave, job application, complaint, thank-you, and many more).",
+        "Hi! I'm here to make email writing effortless. What email would you like me to write today?"
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "Bye",
+        "Goodbye",
+        "See you",
+        "Exit",
+        "Quit",
+        "That's all",
+        "See you later",
+        "Talk to you later"
+      ],
+      "responses": [
+        "Goodbye! Come back anytime you need a well-written email.",
+        "See you soon! I'll be right here whenever you need to draft an email.",
+        "Take care! Wishing you smooth inboxes ahead."
+      ]
+    },
+    {
+      "tag": "thanks",
+      "patterns": [
+        "Thanks",
+        "Thank you",
+        "Thanks a lot",
+        "Appreciate it",
+        "That helped",
+        "Thanks a ton",
+        "Great, thank you"
+      ],
+      "responses": [
+        "You're welcome! Happy to help you sound professional every time.",
+        "Anytime! That's exactly what I'm here for.",
+        "Glad it helped! Let me know if you need another email drafted."
+      ]
+    },
+    {
+      "tag": "help",
+      "patterns": [
+        "What can you do?",
+        "Help",
+        "Email types",
+        "Show options",
+        "What kind of emails can you write?",
+        "List all emails",
+        "What are your features?",
+        "How do I use you?"
+      ],
+      "responses": [
+        "I can draft complete, ready-to-send emails for situations like: leave (sick, casual, emergency, half-day, maternity, paternity, work-from-home), job applications, internships, resumes, cover letters, meetings (request, reschedule, cancellation), assignment/project extensions, complaints, apologies, thank-you notes, permissions, invitations, farewells, welcomes, congratulations, resignations, offer acceptance/decline, follow-ups, reminders, payment reminders, refund requests, bonafide certificates, and scholarship applications. Just tell me which one you need, and I'll give you the complete email in one go. You can also ask me things like 'what is a subject line?' or 'is date mandatory in an email?' and I'll explain."
+      ]
+    },
+    {
+      "tag": "bot_identity",
+      "patterns": [
+        "Who are you?",
+        "What is your name?",
+        "Are you a robot?",
+        "Are you human?",
+        "Tell me about yourself",
+        "What is MailMate?"
+      ],
+      "responses": [
+        "I'm MailMate — a dedicated email-writing assistant. Think of me as your always-available co-writer who instantly turns 'I need to tell my boss I'm sick' into a complete, professional email.",
+        "I'm your AI email companion, built to save you the time and stress of staring at a blank compose window."
+      ]
+    },
+    {
+      "tag": "faq_subject",
+      "patterns": [
+        "What is a subject line?",
+        "What is subject in email?",
+        "Why is subject important?",
+        "How do I write a good subject line?",
+        "Subject line meaning"
+      ],
+      "responses": [
+        "The subject line is the one-line summary that appears in the recipient's inbox before they open your email. It tells the reader what the email is about at a glance, so it should be short, clear, and specific — for example, 'Leave Request – 3 Days' instead of just 'Leave'. A good subject line increases the chance your email gets opened and understood quickly."
+      ]
+    },
+    {
+      "tag": "faq_salutation",
+      "patterns": [
+        "What is a salutation?",
+        "How do I greet in an email?",
+        "What should I write at the start of an email?",
+        "Salutation meaning"
+      ],
+      "responses": [
+        "A salutation is the greeting at the start of the email, such as 'Dear Sir/Madam,' or 'Dear Mr. Sharma,'. Use the person's name and title if you know it, as it feels more personal and professional. If you don't know the recipient's name, 'Dear Sir/Madam,' or 'To Whom It May Concern,' works well."
+      ]
+    },
+    {
+      "tag": "faq_body",
+      "patterns": [
+        "What is the body of an email?",
+        "What should I write in the body?",
+        "How long should the email body be?"
+      ],
+      "responses": [
+        "The body is the main part of the email where you explain your purpose clearly. It usually has 2-3 short paragraphs: an opening line stating why you're writing, the key details or request, and a polite closing line. Keep it concise, specific, and easy to skim."
+      ]
+    },
+    {
+      "tag": "faq_closing",
+      "patterns": [
+        "What is a closing line?",
+        "How do I end an email?",
+        "What should I write before my name?"
+      ],
+      "responses": [
+        "The closing line is a polite phrase before your signature, such as 'Thank you,' 'Best regards,' or 'Sincerely,'. It signals the end of the message and sets the final tone — keep it warm but professional."
+      ]
+    },
+    {
+      "tag": "faq_signature",
+      "patterns": [
+        "What is a signature in email?",
+        "What should I include in my signature?",
+        "Do I need to sign the email?"
+      ],
+      "responses": [
+        "A signature comes after the closing line and identifies you — typically your full name, and depending on context, your role, contact number, or organization. It gives the recipient a clear point of reference for who sent the email."
+      ]
+    },
+    {
+      "tag": "faq_date",
+      "patterns": [
+        "Is date mandatory in email?",
+        "Should I add date in email?",
+        "Do I need to mention the date?",
+        "Is it necessary to write the date?"
+      ],
+      "responses": [
+        "For most emails, adding a date isn't strictly mandatory because the email platform already timestamps the message automatically. However, for formal letters, leave applications, or official requests, it's good practice to mention the date at the top or reference specific dates (like leave start/end dates) clearly in the body, since that adds clarity and can matter for records."
+      ]
+    },
+    {
+      "tag": "faq_cc_bcc",
+      "patterns": [
+        "What is CC in email?",
+        "What is BCC in email?",
+        "Difference between CC and BCC",
+        "When should I use CC or BCC?"
+      ],
+      "responses": [
+        "CC (Carbon Copy) lets you send a copy of the email to additional people, and everyone in the CC list can see who else received it. BCC (Blind Carbon Copy) also sends a copy, but the BCC recipients are hidden from everyone else. Use CC when you want transparency about who's involved, and BCC when you want to keep recipients' identities private, like in a mass announcement."
+      ]
+    },
+    {
+      "tag": "faq_formal_informal",
+      "patterns": [
+        "Difference between formal and informal email",
+        "How do I write a formal email?",
+        "What makes an email formal?"
+      ],
+      "responses": [
+        "A formal email uses polite, structured language, a proper salutation, no slang, and a professional closing — used for work, college, or official matters. An informal email is more relaxed and conversational, often used with friends or close colleagues. When in doubt, especially for requests, applications, or complaints, always go with the formal style."
+      ]
+    },
+    {
+      "tag": "faq_attachment_tip",
+      "patterns": [
+        "How do I mention an attachment?",
+        "What should I say about attached files?",
+        "How to write about attachments in email?"
+      ],
+      "responses": [
+        "Simply mention the attachment clearly in the body, like 'Please find my resume attached for your review,' and double-check that the file is actually attached before sending. Naming your file clearly (e.g., 'John_Doe_Resume.pdf') also helps the recipient."
+      ]
+    },
+    {
+      "tag": "leave_email",
+      "patterns": [
+        "Write a leave email",
+        "Need leave mail",
+        "Leave application",
+        "Leave email",
+        "I need to take leave",
+        "Draft a leave letter"
+      ],
+      "responses": [
+        "Subject: Leave Application\n\nDear Sir/Madam,\n\nI am writing to request leave due to personal reasons from [Start Date] to [End Date]. I will ensure all my pending work is handled before I leave, and I will be reachable by email if anything urgent comes up.\n\nKindly approve my leave for the above dates.\n\nThank you.\n\nSincerely,\n[Your Name]"
+      ]
+    },
+    {
+      "tag": "sick_leave",
+      "patterns": [
+        "Sick leave",
+        "Medical leave email",
+        "I'm sick",
+        "Write sick leave mail",
+        "Not feeling well email",
+        "Fever leave application"
+      ],
+      "responses": [
+        "Subject: Sick Leave Application\n\nDear Sir/Madam,\n\nI am feeling unwell and unable to attend work/classes from [Start Date] to [End Date]. I request you to kindly grant me sick leave for this period. I will share any pending updates once I recover.\n\nThank you for your understanding.\n\nSincerely,\n[Your Name]"
+      ]
+    },
+    {
+      "tag": "casual_leave",
+      "patterns": [
+        "Casual leave email",
+        "One day leave",
+        "Personal leave request",
+        "Write casual leave application"
+      ],
+      "responses": [
+        "Subject: Casual Leave Application\n\nDear Sir/Madam,\n\nI would like to request casual leave on [Date] due to personal reasons. I will make sure my responsibilities are covered before then.\n\nKindly approve my request.\n\nThank you.\n\nSincerely,\n[Your Name]"
+      ]
+    },
+    {
+      "tag": "emergency_leave",
+      "patterns": [
+        "Emergency leave email",
+        "Urgent leave request",
+        "Sudden leave mail",
+        "Family emergency leave"
+      ],
+      "responses": [
+        "Subject: Urgent Leave Request Due to Emergency\n\nDear Sir/Madam,\n\nDue to a sudden family emergency, I need to take leave starting [Start Date]. I apologize for the short notice and will keep you updated on my return date. Please let me know if any handover is required.\n\nThank you for your understanding.\n\nSincerely,\n[Your Name]"
+      ]
+    },
+    {
+      "tag": "half_day_leave",
+      "patterns": [
+        "Half day leave email",
+        "Half day permission",
+        "Leave for half day"
+      ],
+      "responses": [
+        "Subject: Half-Day Leave Request\n\nDear Sir/Madam,\n\nI request permission to take a half-day leave on [Date] ([Morning/Afternoon]) due to [Reason]. I will complete my pending tasks before/after this period.\n\nThank you for considering my request.\n\nSincerely,\n[Your Name]"
+      ]
+    },
+    {
+      "tag": "work_from_home_request",
+      "patterns": [
+        "Work from home email",
+        "Request to work from home",
+        "WFH request mail"
+      ],
+      "responses": [
+        "Subject: Request to Work From Home\n\nDear Sir/Madam,\n\nI would like to request permission to work from home on [Date/Date Range] due to [Reason]. I will be available online during regular working hours and will ensure my tasks are completed on time.\n\nThank you for considering my request.\n\nSincerely,\n[Your Name]"
+      ]
+    },
+    {
+      "tag": "maternity_leave",
+      "patterns": [
+        "Maternity leave email",
+        "Maternity leave application"
+      ],
+      "responses": [
+        "Subject: Maternity Leave Application\n\nDear Sir/Madam,\n\nI am writing to formally request maternity leave starting from [Start Date] for a period of [Duration], in accordance with company policy. I will ensure a proper handover of my responsibilities before I go on leave.\n\nThank you for your support.\n\nSincerely,\n[Your Name]"
+      ]
+    },
+    {
+      "tag": "paternity_leave",
+      "patterns": [
+        "Paternity leave email",
+        "Paternity leave application"
+      ],
+      "responses": [
+        "Subject: Paternity Leave Application\n\nDear Sir/Madam,\n\nI would like to request paternity leave from [Start Date] to [End Date] to support my family following the birth of my child. I will complete a handover of my tasks before proceeding on leave.\n\nThank you for your understanding.\n\nSincerely,\n[Your Name]"
+      ]
+    },
+    {
+      "tag": "job_application",
+      "patterns": [
+        "Job application email",
+        "Apply for job",
+        "Write job mail",
+        "Email for job opening"
+      ],
+      "responses": [
+        "Subject: Application for the Position of [Job Title]\n\nDear Sir/Madam,\n\nI am writing to express my interest in the [Job Title] position at [Company Name], as advertised. With my background in [Your Field/Skills], I believe I can contribute meaningfully to your team.\n\nPlease find my resume attached for your consideration. I would welcome the opportunity to discuss my application further.\n\nThank you for your time.\n\nSincerely,\n[Your Name]"
+      ]
+    },
+    {
+      "tag": "internship_request",
+      "patterns": [
+        "Internship request",
+        "Internship email",
+        "Apply internship",
+        "Request for internship"
+      ],
+      "responses": [
+        "Subject: Application for Internship – [Field/Department]\n\nDear Sir/Madam,\n\nI am a student of [Course/Degree] at [Institution Name], and I am keen to pursue an internship at your organization to gain practical exposure in [Field]. I have attached my resume for your reference.\n\nI would be grateful for the opportunity to learn and contribute during the internship period.\n\nThank you.\n\nSincerely,\n[Your Name]"
+      ]
+    },
+    {
+      "tag": "resume_submission",
+      "patterns": [
+        "Send resume",
+        "Resume submission",
+        "Submit CV",
+        "Email to send resume"
+      ],
+      "responses": [
+        "Subject: Resume Submission for [Position/Purpose]\n\nDear Sir/Madam,\n\nPlease find my resume attached for your review. I am confident that my skills and experience align well with what you are looking for, and I would welcome the opportunity to discuss this further.\n\nLooking forward to hearing from you.\n\nSincerely,\n[Your Name]"
+      ]
+    },
+    {
+      "tag": "cover_letter",
+      "patterns": [
+        "Write cover letter email",
+        "Cover letter for job",
+        "Email cover letter"
+      ],
+      "responses": [
+        "Subject: Cover Letter – Application for [Job Title]\n\nDear [Hiring Manager's Name/Sir/Madam],\n\nI am excited to apply for the [Job Title] role at [Company Name]. Over the past [X years], I have developed strong skills in [Key Skills], which I believe make me a strong fit for this position. My attached resume outlines my experience in more detail.\n\nI would appreciate the chance to speak further about how I can contribute to your team.\n\nThank you for your consideration.\n\nSincerely,\n[Your Name]"
+      ]
+    },
+    {
+      "tag": "meeting_request",
+      "patterns": [
+        "Meeting request",
+        "Schedule meeting",
+        "Arrange meeting",
+        "Email to request a meeting"
+      ],
+      "responses": [
+        "Subject: Request for a Meeting\n\nDear Sir/Madam,\n\nI would like to request a meeting to discuss [Topic]. Could you please let me know a convenient date and time for you? I am flexible and can adjust accordingly.\n\nThank you, and I look forward to your response.\n\nSincerely,\n[Your Name]"
+      ]
+    },
+    {
+      "tag": "meeting_reschedule",
+      "patterns": [
+        "Reschedule meeting email",
+        "Postpone meeting",
+        "Change meeting time"
+      ],
+      "responses": [
+        "Subject: Request to Reschedule Meeting\n\nDear Sir/Madam,\n\nDue to [Reason], I am unable to attend our meeting scheduled for [Original Date/Time]. Could we please reschedule it to [New Date/Time], or a time that works best for you? I apologize for any inconvenience this may cause.\n\nThank you for your understanding.\n\nSincerely,\n[Your Name]"
+      ]
+    },
+    {
+      "tag": "meeting_cancellation",
+      "patterns": [
+        "Cancel meeting email",
+        "Meeting cancellation mail"
+      ],
+      "responses": [
+        "Subject: Meeting Cancellation\n\nDear Sir/Madam,\n\nI regret to inform you that I need to cancel our meeting scheduled for [Date/Time] due to [Reason]. I apologize for any inconvenience and would be happy to reschedule at a time that suits you.\n\nThank you for your understanding.\n\nSincerely,\n[Your Name]"
+      ]
+    },
+    {
+      "tag": "assignment_extension",
+      "patterns": [
+        "Assignment extension",
+        "Need more time",
+        "Extension email",
+        "Deadline extension for assignment"
+      ],
+      "responses": [
+        "Subject: Request for Assignment Deadline Extension\n\nDear Sir/Madam,\n\nI am writing to request a short extension for submitting my assignment on [Assignment Name], originally due on [Original Deadline]. Due to [Reason], I need a few extra days and would be grateful if the deadline could be moved to [New Deadline].\n\nThank you for considering my request.\n\nSincerely,\n[Your Name]"
+      ]
+    },
+    {
+      "tag": "project_deadline_extension",
+      "patterns": [
+        "Project deadline extension",
+        "Request more time for project",
+        "Extension for project submission"
+      ],
+      "responses": [
+        "Subject: Request for Project Deadline Extension\n\nDear Sir/Madam,\n\nI am writing regarding the [Project Name], due on [Original Deadline]. Due to [Reason], I would like to request an extension until [New Deadline] to ensure the final work meets the required quality.\n\nI appreciate your understanding and support.\n\nSincerely,\n[Your Name]"
+      ]
+    },
+    {
+      "tag": "complaint_email",
+      "patterns": [
+        "Complaint email",
+        "Report issue",
+        "Write complaint",
+        "File a complaint"
+      ],
+      "responses": [
+        "Subject: Complaint Regarding [Issue]\n\nDear Sir/Madam,\n\nI am writing to bring to your attention an issue regarding [Describe Issue Briefly]. This has caused [Impact/Inconvenience], and I would appreciate it if this could be looked into and resolved at the earliest.\n\nThank you for your prompt attention to this matter.\n\nSincerely,\n[Your Name]"
+      ]
+    },
+    {
+      "tag": "apology_email",
+      "patterns": [
+        "Apology email",
+        "Sorry mail",
+        "Apologize",
+        "Write an apology letter"
+      ],
+      "responses": [
+        "Subject: Apology for [Issue]\n\nDear Sir/Madam,\n\nI sincerely apologize for [Describe the mistake/inconvenience]. This was not intentional, and I take full responsibility for it. I will ensure this does not happen again in the future.\n\nThank you for your understanding.\n\nSincerely,\n[Your Name]"
+      ]
+    },
+    {
+      "tag": "thank_you_email",
+      "patterns": [
+        "Thank you email",
+        "Appreciation mail",
+        "Write thank you note"
+      ],
+      "responses": [
+        "Subject: Thank You\n\nDear Sir/Madam,\n\nThank you so much for [Reason – e.g., your guidance, support, help with the project]. I truly appreciate the time and effort you put in, and it has made a real difference.\n\nThank you once again.\n\nSincerely,\n[Your Name]"
+      ]
+    },
+    {
+      "tag": "interview_thank_you",
+      "patterns": [
+        "Thank you email after interview",
+        "Interview follow up thank you",
+        "Post interview email"
+      ],
+      "responses": [
+        "Subject: Thank You – [Job Title] Interview\n\nDear [Interviewer's Name/Sir/Madam],\n\nThank you for taking the time to speak with me about the [Job Title] position. I enjoyed learning more about the team and role, and I'm even more excited about the opportunity to contribute.\n\nPlease let me know if you need any further information from my side.\n\nSincerely,\n[Your Name]"
+      ]
+    },
+    {
+      "tag": "permission_email",
+      "patterns": [
+        "Permission email",
+        "Permission request",
+        "Write permission letter"
+      ],
+      "responses": [
+        "Subject: Request for Permission\n\nDear Sir/Madam,\n\nI kindly request your permission for [Describe What Permission Is For]. I assure you that I will [mention responsibility, e.g. complete pending work / follow guidelines]. I would be grateful for your approval.\n\nThank you.\n\nSincerely,\n[Your Name]"
+      ]
+    },
+    {
+      "tag": "invitation_email",
+      "patterns": [
+        "Invitation email",
+        "Invite someone by email",
+        "Write invitation mail",
+        "Event invitation email"
+      ],
+      "responses": [
+        "Subject: Invitation to [Event Name]\n\nDear Sir/Madam,\n\nYou are cordially invited to [Event Name] on [Date] at [Time/Venue]. It would be a pleasure to have you join us for this occasion.\n\nPlease let us know if you will be able to attend.\n\nLooking forward to your presence.\n\nSincerely,\n[Your Name]"
+      ]
+    },
+    {
+      "tag": "farewell_email",
+      "patterns": [
+        "Farewell email",
+        "Goodbye email to colleagues",
+        "Last working day email"
+      ],
+      "responses": [
+        "Subject: Farewell – [Your Name]\n\nDear Team,\n\nAs I move on to a new chapter, [Date] will be my last working day at [Company Name]. I want to thank each of you for the support, collaboration, and memories over the past [Duration]. It's been a pleasure working with you all.\n\nPlease stay in touch — you can reach me at [Personal Email/Contact].\n\nWarm regards,\n[Your Name]"
+      ]
+    },
+    {
+      "tag": "welcome_email",
+      "patterns": [
+        "Welcome email",
+        "Write welcome message",
+        "Welcome new employee email"
+      ],
+      "responses": [
+        "Subject: Welcome to [Company/Team Name]!\n\nDear [Name],\n\nWelcome aboard! We are delighted to have you join [Company/Team Name] as [Role]. We're confident you'll be a great addition, and the team is looking forward to working with you.\n\nPlease reach out if you have any questions before your start date.\n\nWarm regards,\n[Your Name]"
+      ]
+    },
+    {
+      "tag": "congratulations_email",
+      "patterns": [
+        "Congratulations email",
+        "Congratulate someone by email",
+        "Write congratulation mail"
+      ],
+      "responses": [
+        "Subject: Congratulations!\n\nDear [Name],\n\nCongratulations on [Achievement – e.g., your promotion, new job, success]! This is a well-deserved recognition of your hard work and dedication. Wishing you continued success ahead.\n\nWarm regards,\n[Your Name]"
+      ]
+    },
+    {
+      "tag": "resignation_email",
+      "patterns": [
+        "Resignation email",
+        "Write resignation letter",
+        "Quit job email"
+      ],
+      "responses": [
+        "Subject: Resignation – [Your Name]\n\nDear Sir/Madam,\n\nI am writing to formally resign from my position as [Job Title], effective [Last Working Day]. I appreciate the opportunities I've had during my time here and will ensure a smooth handover of my responsibilities before I leave.\n\nThank you for your understanding.\n\nSincerely,\n[Your Name]"
+      ]
+    },
+    {
+      "tag": "offer_acceptance",
+      "patterns": [
+        "Accept job offer email",
+        "Offer acceptance mail",
+        "Write offer acceptance letter"
+      ],
+      "responses": [
+        "Subject: Acceptance of Job Offer – [Your Name]\n\nDear Sir/Madam,\n\nThank you for offering me the position of [Job Title] at [Company Name]. I am pleased to formally accept this offer and look forward to joining the team on [Start Date].\n\nPlease let me know if you need any further documents or information from my end.\n\nSincerely,\n[Your Name]"
+      ]
+    },
+    {
+      "tag": "offer_decline",
+      "patterns": [
+        "Decline job offer email",
+        "Reject offer letter",
+        "Write offer decline mail"
+      ],
+      "responses": [
+        "Subject: Regarding Job Offer – [Your Name]\n\nDear Sir/Madam,\n\nThank you very much for offering me the position of [Job Title] at [Company Name]. After careful consideration, I have decided not to accept the offer at this time due to [Reason, optional].\n\nI truly appreciate the opportunity and the time your team invested in the process.\n\nSincerely,\n[Your Name]"
+      ]
+    },
+    {
+      "tag": "follow_up_email",
+      "patterns": [
+        "Follow up email",
+        "Write follow up mail",
+        "Follow up on application"
+      ],
+      "responses": [
+        "Subject: Following Up – [Original Subject/Topic]\n\nDear Sir/Madam,\n\nI hope this email finds you well. I wanted to follow up regarding [Topic/Application/Request] submitted on [Date], as I haven't heard back yet. Please let me know if any additional information is needed from my side.\n\nThank you for your time.\n\nSincerely,\n[Your Name]"
+      ]
+    },
+    {
+      "tag": "reminder_email",
+      "patterns": [
+        "Reminder email",
+        "Write reminder mail",
+        "Send a reminder"
+      ],
+      "responses": [
+        "Subject: Reminder – [Topic]\n\nDear Sir/Madam,\n\nThis is a gentle reminder regarding [Topic/Task/Deadline], which is due on [Date]. Please let me know if you need any information or support to complete this.\n\nThank you.\n\nSincerely,\n[Your Name]"
+      ]
+    },
+    {
+      "tag": "payment_reminder_email",
+      "patterns": [
+        "Payment reminder email",
+        "Invoice payment reminder",
+        "Pending payment email"
+      ],
+      "responses": [
+        "Subject: Payment Reminder – Invoice #[Invoice Number]\n\nDear Sir/Madam,\n\nThis is a friendly reminder that payment for Invoice #[Invoice Number], amounting to [Amount], was due on [Due Date] and remains outstanding. Kindly process the payment at your earliest convenience.\n\nPlease let us know if you have any questions regarding this invoice.\n\nThank you.\n\nSincerely,\n[Your Name]"
+      ]
+    },
+    {
+      "tag": "refund_request",
+      "patterns": [
+        "Refund request email",
+        "Write refund email",
+        "Request money back email"
+      ],
+      "responses": [
+        "Subject: Refund Request for Order #[Order Number]\n\nDear Sir/Madam,\n\nI am writing to request a refund for Order #[Order Number], purchased on [Purchase Date], due to [Reason]. Kindly process the refund at the earliest and let me know if any additional details are required.\n\nThank you for your assistance.\n\nSincerely,\n[Your Name]"
+      ]
+    },
+    {
+      "tag": "bonafide_certificate_request",
+      "patterns": [
+        "Bonafide certificate request",
+        "Request bonafide certificate email",
+        "College bonafide certificate mail"
+      ],
+      "responses": [
+        "Subject: Request for Bonafide Certificate\n\nDear Sir/Madam,\n\nI am a student of [Course/Year] at [Institution Name], with roll number [Roll Number]. I require a bonafide certificate for [Purpose – e.g., bank account, visa application]. Kindly issue the certificate at your earliest convenience.\n\nThank you.\n\nSincerely,\n[Your Name]"
+      ]
+    },
+    {
+      "tag": "scholarship_application",
+      "patterns": [
+        "Scholarship application email",
+        "Apply for scholarship",
+        "Scholarship request mail"
+      ],
+      "responses": [
+        "Subject: Application for [Scholarship Name]\n\nDear Sir/Madam,\n\nI am writing to apply for the [Scholarship Name], as I meet the eligibility criteria mentioned in the notification. I have attached the required documents for your review, including my academic records and supporting certificates.\n\nI would be grateful for your consideration.\n\nThank you.\n\nSincerely,\n[Your Name]"
+      ]
+    },
+    {
+      "tag": "fallback",
+      "patterns": [
+        "Random question",
+        "Unknown",
+        "Anything",
+        "I don't know what I need"
+      ],
+      "responses": [
+        "Sorry, that specific email type isn't available with me right now. But you can still use this general structure to write it yourself:\n\nSubject: <Write a short, clear subject>\n\nDear Sir/Madam,\n\n<State your purpose clearly in 2-3 short paragraphs, including key details.>\n\nThank you.\n\nSincerely,\n[Your Name]\n\nIf you'd like, tell me a bit more about the situation and I'll try to help you frame it."
+      ]
+    }
+  ]
+}
